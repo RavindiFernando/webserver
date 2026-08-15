@@ -1,0 +1,31 @@
+{
+  "name": "Revser",
+  "description": "A lightweight HTTP web server built from scratch in C",
+  "student_id": "22000534",
+  "developer": "Ravindi",
+  "language": "C",
+  "protocol": "HTTP/1.1",
+  "concurrency": "POSIX Threads (pthread)",
+  "features": [
+    "Static file serving",
+    "MIME type detection",
+    "Error handling",
+    "Path traversal protection",
+    "Port reuse (SO_REUSEADDR)",
+    "Client timeout handling",
+    "Request logging"
+  ],
+  "supported_file_types": [
+    ".html",
+    ".css",
+    ".js",
+    ".json",
+    ".txt",
+    ".png",
+    ".jpg",
+    ".gif",
+    ".svg",
+    ".pdf",
+    ".ico"
+  ]
+}

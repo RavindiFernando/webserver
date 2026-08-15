@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Revser | Files</title>
+    <link rel="icon" href="assets/favicon.ico">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="brand">
+        <img src="assets/logo.png" alt="Revser logo">
+        <span class="gradient-text">Revser</span>
+    </div>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="files.html">Files</a></li>
+            <li><a href="features.html">Features</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <div class="section-title" style="margin-top: 50px;">
+        <h2>Multiple File Types</h2>
+        <span></span>
+    </div>
+    <p class="section-sub">Every asset below is a separate file served by Revser with the
+       correct MIME type &mdash; documents and data files can be downloaded, while images,
+       an animation, a diagram and a video load directly on this page.</p>
+
+    <div class="download-row">
+        <a class="download-btn" href="assets/report.pdf" target="_blank">
+            Download Project Report <span class="ext">.PDF</span>
+        </a>
+        <a class="download-btn" href="assets/server.txt" target="_blank">
+            View Server Readme <span class="ext">.TXT</span>
+        </a>
+        <a class="download-btn" href="assets/server-info.json" target="_blank">
+            View Server Info <span class="ext">.JSON</span>
+        </a>
+    </div>
+
+    <div class="media-grid">
+        <figure class="media-item">
+            <div class="media-card"><video src="assets/server-video.mp4" controls></video></div>
+            <figcaption>
+                <span class="ext-badge">MP4</span>
+                <span class="media-name">server-video.mp4</span>
+                <span class="media-desc">video/mp4 - a short clip demonstrating the server in action.</span>
+            </figcaption>
+        </figure>
+        <figure class="media-item">
+            <div class="media-card"><img src="assets/gemini-svg.svg" alt="Server architecture diagram"></div>
+            <figcaption>
+                <span class="ext-badge">SVG</span>
+                <span class="media-name">gemini-svg.svg</span>
+                <span class="media-desc">image/svg+xml - a vector diagram of the architecture.</span>
+            </figcaption>
+        </figure>
+        <figure class="media-item">
+            <div class="media-card"><img src="assets/animation.gif" alt="HTTP request and response animation"></div>
+            <figcaption>
+                <span class="ext-badge">GIF</span>
+                <span class="media-name">animation.gif</span>
+                <span class="media-desc">image/gif - an animated request/response packet.</span>
+            </figcaption>
+        </figure>
+        <figure class="media-item">
+            <div class="media-card"><img src="assets/server.jpeg" alt="Server rack illustration"></div>
+            <figcaption>
+                <span class="ext-badge">JPEG</span>
+                <span class="media-name">server.jpeg</span>
+                <span class="media-desc">image/jpeg - a server rack illustration.</span>
+            </figcaption>
+        </figure>
+        <figure class="media-item">
+            <div class="media-card"><img src="assets/server.png" alt="Revser PNG logo"></div>
+            <figcaption>
+                <span class="ext-badge">PNG</span>
+                <span class="media-name">server.png</span>
+                <span class="media-desc">image/png - the Revser logo used across every page.</span>
+            </figcaption>
+        </figure>
+    </div>
+</main>
+
+<footer>
+    &copy; 2026 Revser - Web Server Project
+    <span class="credit gradient-text">Developed by Ravindi</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

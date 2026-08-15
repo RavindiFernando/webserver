@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Revser | Features</title>
+    <link rel="icon" href="assets/favicon.ico">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="brand">
+        <img src="assets/logo.png" alt="Revser logo">
+        <span class="gradient-text">Revser</span>
+    </div>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="files.html">Files</a></li>
+            <li><a href="features.html">Features</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <div class="section-title" style="margin-top: 50px;">
+        <h2>What Revser Offers</h2>
+        <span></span>
+    </div>
+    <p class="section-sub">Everything the server handles under the hood, from request
+       parsing to security and performance.</p>
+
+    <div class="card-grid">
+        <div class="card">
+            <h3>HTTP/1.1 Requests</h3>
+            <p>Handles HTTP/1.1 GET requests, parsing method and path from the raw request line.</p>
+        </div>
+        <div class="card">
+            <h3>Multi-threaded</h3>
+            <p>Multi-threaded client support using POSIX Threads (pthread) for concurrent connections.</p>
+        </div>
+        <div class="card">
+            <h3>File Serving</h3>
+            <p>Reads files directly from the file system and serves both text (HTML, CSS, JS) and binary (images, video, PDFs).</p>
+        </div>
+        <div class="card">
+            <h3>Multiple MIME Types</h3>
+            <p>Detects file extensions to serve HTML, CSS, JS, images and more with correct headers.</p>
+        </div>
+        <div class="card">
+            <h3>Error Handling</h3>
+            <p>Gracefully handles invalid or malformed requests with proper HTTP status codes. <a href="does-not-exist.html" class="inline-link">Try a broken link &rarr;</a></p>
+        </div>
+        <div class="card">
+            <h3>Path Traversal Protection</h3>
+            <p>Validates requested paths to block unauthorized access outside the web root.</p>
+        </div>
+        <div class="card">
+            <h3>Port Reuse</h3>
+            <p>Uses <code>SO_REUSEADDR</code> to allow the server to restart quickly on the same port.</p>
+        </div>
+        <div class="card">
+            <h3>Efficient Streaming</h3>
+            <p>File streaming keeps memory usage low even when serving larger files.</p>
+        </div>
+        <div class="card">
+            <h3>Request Logging</h3>
+            <p>Logs incoming client requests for visibility into server activity.</p>
+        </div>
+        <div class="card">
+            <h3>Timeout Handling</h3>
+            <p>Automatically times out idle client connections to keep the server responsive.</p>
+        </div>
+        <div class="card">
+            <h3>Binary File Support</h3>
+            <p>Files are opened with <code>fopen(filename, "rb")</code>, so images, video and PDFs transfer without corruption.</p>
+        </div>
+        <div class="card">
+            <h3>Reliable Data Transmission</h3>
+            <p>A custom <code>send_all()</code> loops until every byte is sent, and <code>SIGPIPE</code> is ignored so a client disconnecting mid-transfer can't crash the server.</p>
+        </div>
+        <div class="card">
+            <h3>Graceful Shutdown</h3>
+            <p>Handles <code>Ctrl+C</code> and closes the listening socket cleanly before exiting.</p>
+        </div>
+    </div>
+
+</main>
+
+<footer>
+    &copy; 2026 Revser - Web Server Project
+    <span class="credit gradient-text">Developed by Ravindi</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

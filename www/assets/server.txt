@@ -1,0 +1,40 @@
+Revser - Simple C Web Server
+=============================
+
+Student ID: 22000534
+Developed by: Ravindi
+
+Overview
+--------
+Revser is a lightweight HTTP web server written from scratch in C using
+TCP socket programming. It handles HTTP/1.1 GET requests, supports
+concurrent clients through POSIX threads, and serves static files of
+multiple types with correct MIME type detection.
+
+Supported File Types
+---------------------
+- .html  text/html
+- .css   text/css
+- .js    application/javascript
+- .json  application/json
+- .txt   text/plain
+- .png   image/png
+- .jpg   image/jpeg
+- .gif   image/gif
+- .svg   image/svg+xml
+- .pdf   application/pdf
+- .ico   image/x-icon
+
+Features
+--------
+- HTTP/1.1 request parsing
+- Multi-threaded client handling (pthread)
+- Static file serving with MIME detection
+- Error handling for invalid requests
+- Path traversal protection
+- Port reuse via SO_REUSEADDR
+- Client connection timeout handling
+- Request logging
+
+This file itself is served as text/plain, demonstrating the server's
+support for plain text file delivery.

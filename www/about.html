@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Revser | About</title>
+    <link rel="icon" href="assets/favicon.ico">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="brand">
+        <img src="assets/logo.png" alt="Revser logo">
+        <span class="gradient-text">Revser</span>
+    </div>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="files.html">Files</a></li>
+            <li><a href="features.html">Features</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <div class="section-title" style="margin-top: 50px;">
+        <h2>What Revser Offers</h2>
+        <span></span>
+    </div>
+
+    <section>
+        <p><strong>Revser</strong> is an educational implementation of a lightweight
+           HTTP server developed using the C programming language. The project focuses
+           on demonstrating how a web server accepts client connections, processes HTTP
+           requests, retrieves requested resources from the file system, and sends
+           appropriate HTTP responses back to the client.</p>
+        <p>It follows a modular design by separating request processing, response
+           generation, file handling, MIME type detection, and error handling into individual
+           functions. It also supports concurrent client connections through multi-threading,
+           allowing multiple users to access the server simultaneously.</p>
+        <p>The implementation includes several optimizations to improve efficiency and
+           reliability, including buffered file streaming, reliable transmission via a
+           custom <code>send_all()</code> function with <code>SIGPIPE</code> handling for
+           clients that disconnect mid-transfer, binary-safe file reads for images, video
+           and PDFs, socket reuse, client timeout handling, secure path validation, and a
+           graceful shutdown on <code>Ctrl+C</code>.</p>
+        <p>This project provides a practical understanding of the core concepts behind
+           modern web servers while maintaining a simple and easy-to-understand codebase
+           suitable for learning network programming and HTTP communication.</p>
+    </section>
+
+    <div class="section-title">
+        <h2>How a Request Travels Through Revser</h2>
+        <span></span>
+    </div>
+
+    <div class="timeline">
+        <div class="timeline-item">
+            <h3>1. Accept Connection</h3>
+            <p>The server listens on a TCP socket and accepts an incoming client connection.</p>
+        </div>
+        <div class="timeline-item">
+            <h3>2. Parse Request</h3>
+            <p>The raw HTTP request line is read to extract the method and requested path.</p>
+        </div>
+        <div class="timeline-item">
+            <h3>3. Resolve File</h3>
+            <p>The path is mapped to a file on disk, defaulting to <code>index.html</code> when needed.</p>
+        </div>
+        <div class="timeline-item">
+            <h3>4. Detect MIME Type</h3>
+            <p>The file extension determines the correct <code>Content-Type</code> header.</p>
+        </div>
+        <div class="timeline-item">
+            <h3>5. Stream Response</h3>
+            <p>Headers and file bytes are written back to the client socket.</p>
+        </div>
+    </div>
+
+    <div class="section-title">
+        <h2>Learning Outcomes</h2>
+        <span></span>
+    </div>
+    <p class="section-sub">Skills and concepts gained through building this project:</p>
+
+    <section>
+        <ul class="check-list">
+            <li>TCP socket programming and the client-server model.</li>
+            <li>The HTTP protocol and request-response cycle.</li>
+            <li>Building a functioning web server from scratch in C.</li>
+            <li>Concurrent programming with POSIX threads.</li>
+            <li>File I/O and MIME type handling.</li>
+            <li>HTTP status codes and error handling.</li>
+            <li>Basic web server security and performance optimizations.</li>
+        </ul>
+    </section>
+
+</main>
+
+<footer>
+    &copy; 2026 Revser - Web Server Project
+    <span class="credit gradient-text">Developed by Ravindi</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
